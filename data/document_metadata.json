@@ -1,0 +1,106 @@
+[
+  {
+    "file": "sop-001.html",
+    "document_id": "sop-001",
+    "department": "后端服务",
+    "key_topics": [
+      "OOM 排查",
+      "服务超时",
+      "降级策略",
+      "故障分级"
+    ]
+  },
+  {
+    "file": "sop-002.html",
+    "document_id": "sop-002",
+    "department": "数据库 DBA",
+    "key_topics": [
+      "主从延迟",
+      "慢查询",
+      "连接池满",
+      "数据恢复"
+    ]
+  },
+  {
+    "file": "sop-003.html",
+    "document_id": "sop-003",
+    "department": "前端",
+    "key_topics": [
+      "页面白屏",
+      "CDN 资源加载失败",
+      "兼容性",
+      "性能劣化"
+    ]
+  },
+  {
+    "file": "sop-004.html",
+    "document_id": "sop-004",
+    "department": "SRE",
+    "key_topics": [
+      "K8s 集群问题",
+      "监控告警",
+      "容量规划",
+      "故障响应"
+    ]
+  },
+  {
+    "file": "sop-005.html",
+    "document_id": "sop-005",
+    "department": "安全团队",
+    "key_topics": [
+      "安全事件分级",
+      "入侵检测",
+      "漏洞响应"
+    ]
+  },
+  {
+    "file": "sop-006.html",
+    "document_id": "sop-006",
+    "department": "数据平台",
+    "key_topics": [
+      "数据管道故障",
+      "ETL 失败",
+      "Spark 集群"
+    ]
+  },
+  {
+    "file": "sop-007.html",
+    "document_id": "sop-007",
+    "department": "移动端",
+    "key_topics": [
+      "App 崩溃率",
+      "热修复",
+      "推送服务"
+    ]
+  },
+  {
+    "file": "sop-008.html",
+    "document_id": "sop-008",
+    "department": "AI & 算法",
+    "key_topics": [
+      "模型推理延迟",
+      "推荐质量下降",
+      "GPU 集群"
+    ]
+  },
+  {
+    "file": "sop-009.html",
+    "document_id": "sop-009",
+    "department": "QA",
+    "key_topics": [
+      "测试环境故障",
+      "自动化测试",
+      "发版卡点"
+    ]
+  },
+  {
+    "file": "sop-010.html",
+    "document_id": "sop-010",
+    "department": "网络 & CDN",
+    "key_topics": [
+      "CDN 节点故障",
+      "DNS 异常",
+      "DDoS 防护"
+    ]
+  }
+]
