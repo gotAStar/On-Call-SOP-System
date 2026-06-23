@@ -4,21 +4,68 @@
     "document_id": "sop-001",
     "department": "后端服务",
     "key_topics": [
-      "OOM 排查",
+      "后端服务",
+      "服务大面积超时",
+      "单服务OOM崩溃",
+      "数据库连接池耗尽",
+      "消息队列积压",
+      "配置变更导致服务异常"
+    ],
+    "title": "后端服务 On-Call SOP",
+    "aliases": [
+      "后端服务 On-Call SOP",
+      "后端服务",
+      "后端",
+      "服务",
+      "OOM",
       "服务超时",
-      "降级策略",
-      "故障分级"
+      "降级",
+      "故障分级",
+      "接口超时",
+      "服务挂了",
+      "服务大面积超时",
+      "单服务OOM崩溃",
+      "数据库连接池耗尽",
+      "消息队列积压",
+      "配置变更导致服务异常"
+    ],
+    "intent_tags": [
+      "backend",
+      "service",
+      "oom"
     ]
   },
   {
     "file": "sop-002.html",
     "document_id": "sop-002",
-    "department": "数据库 DBA",
+    "department": "数据库DBA",
     "key_topics": [
+      "数据库DBA",
+      "主从复制中断",
+      "数据库连接数暴涨",
+      "磁盘空间告急",
+      "大事务阻塞",
+      "Redis内存溢出"
+    ],
+    "title": "数据库DBA On-Call SOP",
+    "aliases": [
+      "数据库DBA On-Call SOP",
+      "数据库DBA",
+      "数据库",
+      "DBA",
       "主从延迟",
       "慢查询",
-      "连接池满",
-      "数据恢复"
+      "连接池",
+      "数据恢复",
+      "复制延迟",
+      "主从复制中断",
+      "数据库连接数暴涨",
+      "磁盘空间告急",
+      "大事务阻塞",
+      "Redis内存溢出"
+    ],
+    "intent_tags": [
+      "database"
     ]
   },
   {
@@ -26,10 +73,30 @@
     "document_id": "sop-003",
     "department": "前端",
     "key_topics": [
-      "页面白屏",
-      "CDN 资源加载失败",
+      "前端",
+      "前端Web",
+      "故障处理指南",
+      "白屏/页面无法加载",
+      "JS错误率突增",
+      "页面加载性能下降"
+    ],
+    "title": "前端Web On-Call SOP & 故障处理指南",
+    "aliases": [
+      "前端Web On-Call SOP & 故障处理指南",
+      "前端",
+      "白屏",
+      "CDN 资源",
       "兼容性",
-      "性能劣化"
+      "性能劣化",
+      "前端Web",
+      "故障处理指南",
+      "白屏/页面无法加载",
+      "JS错误率突增",
+      "页面加载性能下降"
+    ],
+    "intent_tags": [
+      "frontend",
+      "cdn"
     ]
   },
   {
@@ -37,10 +104,35 @@
     "document_id": "sop-004",
     "department": "SRE",
     "key_topics": [
-      "K8s 集群问题",
-      "监控告警",
+      "SRE",
+      "SRE基础设施",
+      "Kubernetes节点NotReady",
+      "Etcd集群异常",
+      "Ingress网关过载",
+      "CI/CD流水线大面积失败"
+    ],
+    "title": "SRE基础设施 On-Call SOP",
+    "aliases": [
+      "SRE基础设施 On-Call SOP",
+      "SRE",
+      "监控",
+      "告警",
       "容量规划",
-      "故障响应"
+      "故障响应",
+      "K8s",
+      "集群问题",
+      "War Room",
+      "P0",
+      "SRE基础设施",
+      "Kubernetes节点NotReady",
+      "Etcd集群异常",
+      "Ingress网关过载",
+      "CI/CD流水线大面积失败"
+    ],
+    "intent_tags": [
+      "sre",
+      "infra",
+      "incident"
     ]
   },
   {
@@ -48,9 +140,31 @@
     "document_id": "sop-005",
     "department": "安全团队",
     "key_topics": [
-      "安全事件分级",
-      "入侵检测",
-      "漏洞响应"
+      "安全团队",
+      "信息安全",
+      "DDoS攻击",
+      "SQL注入攻击",
+      "数据泄露事件",
+      "恶意软件感染"
+    ],
+    "title": "信息安全 On-Call SOP",
+    "aliases": [
+      "信息安全 On-Call SOP",
+      "安全团队",
+      "安全",
+      "黑客攻击",
+      "入侵",
+      "漏洞响应",
+      "安全事件",
+      "DDoS",
+      "信息安全",
+      "DDoS攻击",
+      "SQL注入攻击",
+      "数据泄露事件",
+      "恶意软件感染"
+    ],
+    "intent_tags": [
+      "security"
     ]
   },
   {
@@ -58,9 +172,29 @@
     "document_id": "sop-006",
     "department": "数据平台",
     "key_topics": [
-      "数据管道故障",
-      "ETL 失败",
-      "Spark 集群"
+      "数据平台",
+      "离线任务大面积失败",
+      "Flink实时任务异常",
+      "HDFS存储异常",
+      "数据质量问题",
+      "Kafka集群故障"
+    ],
+    "title": "数据平台 On-Call SOP",
+    "aliases": [
+      "数据平台 On-Call SOP",
+      "数据平台",
+      "数据管道",
+      "ETL",
+      "Spark",
+      "离线任务",
+      "离线任务大面积失败",
+      "Flink实时任务异常",
+      "HDFS存储异常",
+      "数据质量问题",
+      "Kafka集群故障"
+    ],
+    "intent_tags": [
+      "data"
     ]
   },
   {
@@ -68,9 +202,29 @@
     "document_id": "sop-007",
     "department": "移动端",
     "key_topics": [
-      "App 崩溃率",
+      "移动端",
+      "移动客户端",
+      "崩溃率突增",
+      "网络请求异常",
+      "内存泄漏导致OOM",
+      "推送服务异常"
+    ],
+    "title": "移动客户端 On-Call SOP",
+    "aliases": [
+      "移动客户端 On-Call SOP",
+      "移动端",
+      "App",
+      "崩溃率",
       "热修复",
-      "推送服务"
+      "推送服务",
+      "移动客户端",
+      "崩溃率突增",
+      "网络请求异常",
+      "内存泄漏导致OOM",
+      "推送服务异常"
+    ],
+    "intent_tags": [
+      "mobile"
     ]
   },
   {
@@ -78,9 +232,34 @@
     "document_id": "sop-008",
     "department": "AI & 算法",
     "key_topics": [
-      "模型推理延迟",
+      "AI & 算法",
+      "AI算法",
+      "模型服务故障处理指南",
+      "模型推理延迟突增",
+      "模型效果下降",
+      "GPU集群资源不足"
+    ],
+    "title": "AI算法 On-Call SOP & 模型服务故障处理指南",
+    "aliases": [
+      "AI算法 On-Call SOP & 模型服务故障处理指南",
+      "AI & 算法",
+      "AI",
+      "算法",
+      "机器学习",
+      "模型",
       "推荐质量下降",
-      "GPU 集群"
+      "模型推理",
+      "GPU",
+      "AI算法",
+      "模型服务故障处理指南",
+      "模型推理延迟突增",
+      "模型效果下降",
+      "GPU集群资源不足"
+    ],
+    "intent_tags": [
+      "ai",
+      "model",
+      "service"
     ]
   },
   {
@@ -88,9 +267,29 @@
     "document_id": "sop-009",
     "department": "QA",
     "key_topics": [
-      "测试环境故障",
+      "QA",
+      "QA质量保障",
+      "自动化测试大面积失败",
+      "测试环境不可用",
+      "性能测试环境异常",
+      "测试数据问题"
+    ],
+    "title": "QA质量保障 On-Call SOP",
+    "aliases": [
+      "QA质量保障 On-Call SOP",
+      "QA",
+      "测试",
+      "测试环境",
       "自动化测试",
-      "发版卡点"
+      "发版",
+      "QA质量保障",
+      "自动化测试大面积失败",
+      "测试环境不可用",
+      "性能测试环境异常",
+      "测试数据问题"
+    ],
+    "intent_tags": [
+      "qa"
     ]
   },
   {
@@ -98,9 +297,29 @@
     "document_id": "sop-010",
     "department": "网络 & CDN",
     "key_topics": [
-      "CDN 节点故障",
-      "DNS 异常",
-      "DDoS 防护"
+      "网络 & CDN",
+      "网络",
+      "CDN",
+      "CDN节点故障",
+      "DNS解析异常",
+      "跨区域网络延迟"
+    ],
+    "title": "网络与CDN On-Call SOP",
+    "aliases": [
+      "网络与CDN On-Call SOP",
+      "网络 & CDN",
+      "网络",
+      "CDN",
+      "DNS",
+      "DDoS",
+      "CDN节点故障",
+      "DNS解析异常",
+      "跨区域网络延迟"
+    ],
+    "intent_tags": [
+      "network",
+      "cdn",
+      "security"
     ]
   }
 ]

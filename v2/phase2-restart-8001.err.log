@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\shared\search.py", line 17, in <module>
+    from fastembed import TextEmbedding
+ModuleNotFoundError: No module named 'fastembed'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\phase2_restart_8001_runner.py", line 2, in <module>
+    run_server(host="127.0.0.1", port=8001)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\backend\server.py", line 91, in run_server
+    server = create_server(host=host, port=port)
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\backend\server.py", line 85, in create_server
+    search_engine = engine or load_default_engine()
+                              ~~~~~~~~~~~~~~~~~~~^^
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\shared\search.py", line 777, in load_default_engine
+    return SemanticSearchEngine(
+        data_dir=DEFAULT_DATA_DIR,
+        metadata_path=DEFAULT_METADATA_PATH,
+        model_cache_dir=DEFAULT_MODEL_CACHE_DIR,
+    )
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\shared\search.py", line 451, in __init__
+    self.embedder = embedder or DenseEmbedder(cache_dir=model_cache_dir)
+                                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\USC\2026Summer\Intern_China\MoonShot\Development\v2\shared\search.py", line 404, in __init__
+    raise RuntimeError(
+    ...<2 lines>...
+    ) from FASTEMBED_IMPORT_ERROR
+RuntimeError: Semantic search requires the `fastembed` package. Install it with `python -m pip install fastembed` before starting phase 2.
